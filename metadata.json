@@ -1,0 +1,6 @@
+{
+  "name": "Wayfarer AI: Explainable Route & Itinerary Planner",
+  "description": "An explainable, agentic travel planner that organizes traveler-selected places into feasible, personalized daily routes with DBSCAN clustering, conflict detection, and intelligent recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
